@@ -24,9 +24,9 @@
       "command": "npx",
       "args": [
         "-y",
-        "@cleanlanguage/mcp@0.33.249"
+        "@cleanlanguage/mcp@0.33.261"
       ]
     }
   },
-  "version": "0.33.249"
+  "version": "0.33.261"
 }
